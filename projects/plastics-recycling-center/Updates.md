@@ -46,4 +46,23 @@ Design process has started
               - MAYBE can be 3D printed - more research needs to be done
               - holds good amounts of weight (higher it gets the less stable it becomes)
               - collapsible - SPACE EFFICIENT
-        
+# Shredder Update 12/10
+
+## Motor
+  - Got measurments for the motor
+      - (see notebook for exact measurements in inches)
+      - VEVOR - Model: SY-1HP- 4P-1334-C
+## Gear Reductor
+  - Model: E-RV
+  - Size - 63
+  - Ratio - 1:40
+  - (see notebook for exact measurements)
+
+## Shredder Kit Requirements 
+  - 0.6" opening
+  - 0.1" key
+
+## NEW OBJECTIVES
+  - Design a model in INVENTOR to scale to fit the motor
+    - Shredder as well
+        - (see measurements for accurate design in notebook)
