@@ -66,3 +66,20 @@ Design process has started
   - Design a model in INVENTOR to scale to fit the motor
     - Shredder as well
         - (see measurements for accurate design in notebook)
+
+## Shredder Update 12/17
+
+<img width="2000" height="2828" alt="image" src="https://github.com/user-attachments/assets/121dd0db-c2bf-41b4-b6c9-525c030babb0" />
+  - The hopper design we will be basing ours on is attached
+  - measurements/scale is subject to change
+      - SEE NOTEBOOK FOR ANY CHANGES
+
+  - The base for the shredder is complete
+      - design for the base needs to be confirmed before we move on
+           - Checklist:
+               - Measurements
+               - Scale
+               - Attachment points
+                   - Compatibility with the other casing parts
+  - Any other criteria that needs to be met maybe appear next time we work on the designs
+      - New checklist additions will be listed within the notebook - REFER THERE FOR UPDATES
