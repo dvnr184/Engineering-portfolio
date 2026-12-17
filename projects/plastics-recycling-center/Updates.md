@@ -67,7 +67,7 @@ Design process has started
     - Shredder as well
         - (see measurements for accurate design in notebook)
 
-## Shredder Update 12/17
+# Shredder Update 12/17
 
 <img width="2000" height="2828" alt="image" src="https://github.com/user-attachments/assets/121dd0db-c2bf-41b4-b6c9-525c030babb0" />
   - The hopper design we will be basing ours on is attached
